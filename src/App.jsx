@@ -1,17 +1,11 @@
 import './App.css'
-import { useState } from 'react';
+import Task1 from './components/Task1';
 
 function App() {
 
-  const [count, setCount] = useState(0);
-
   return (
     <>
-      <div style={{ fontFamily: "sans-serif" }}>
-        <h3>Task 03 — Title Sync</h3>
-        <p>Count: {count}</p>
-        <button onClick={() => setCount((c) => c + 1)}>+1</button>
-      </div>
+     <Task1 />
     </>
   );
 }
